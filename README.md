@@ -14,11 +14,11 @@ x install epiq
 
 ## Code insight
 
-Total: **136,628** lines of code across **998** files in the top 5 languages.
+Total: **136,973** lines of code across **999** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 101,809 | 9,437 | 19,893 | 781 |
+| TypeScript | 102,154 | 9,455 | 19,940 | 782 |
 | Tsx | 26,433 | 2,213 | 2,498 | 188 |
 | Json | 7,587 | 0 | 0 | 7 |
 | JavaScript | 566 | 92 | 94 | 15 |
@@ -32,38 +32,38 @@ Total: **136,628** lines of code across **998** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.19.0` (2026-11-23)
-- **Last commit**: 2026-11-27
+- **Latest**: `v1.19.1` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 595 · **Forks**: 25 · **Open issues**: 20 · **Contributors**: 9
+- **Stars**: 595 · **Forks**: 26 · **Open issues**: 20 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 589 · **Open PRs**: 0 · **Closed issues**: 19 · **Open issues**: 1 · **Commits**: 1668
+- **Releases**: 70 · **Merged PRs**: 591 · **Open PRs**: 0 · **Closed issues**: 19 · **Open issues**: 1 · **Commits**: 1670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 4 | 78 | 0 | 1 | 1 | 77 |
-| last60d | 2026-10-02 | 17 | 181 | 0 | 7 | 1 | 286 |
-| 90d | 2026-09-02 | 28 | 402 | 0 | 9 | 1 | 720 |
-| last180d | 2026-06-04 | 58 | 553 | 0 | 17 | 1 | 1170 |
-| 360d | 2025-12-06 | 69 | 589 | 0 | 18 | 1 | 1584 |
-| last720d | 2024-12-11 | 69 | 589 | 0 | 19 | 1 | 1668 |
+| 30d | 2026-11-02 | 5 | 80 | 0 | 1 | 1 | 79 |
+| last60d | 2026-10-03 | 18 | 183 | 0 | 6 | 1 | 288 |
+| 90d | 2026-09-03 | 29 | 374 | 0 | 9 | 1 | 722 |
+| last180d | 2026-06-05 | 59 | 555 | 0 | 17 | 1 | 1172 |
+| 360d | 2025-12-07 | 70 | 591 | 0 | 18 | 1 | 1586 |
+| last720d | 2024-12-12 | 70 | 591 | 0 | 19 | 1 | 1670 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.0/epiq-linux-arm64) | 130.0 MiB | `native/linux/arm64` |
-| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.0/epiq-linux-x64) | 132.4 MiB | `other` |
-| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.0/epiq-macos-arm64) | 120.3 MiB | `native/darwin/arm64` |
-| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.0/epiq-macos-x64) | 123.3 MiB | `native/darwin/x64` |
-| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.0/epiq-windows-x64.exe) | 96.5 MiB | `native/win/x64` |
+| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-linux-arm64) | 130.0 MiB | `native/linux/arm64` |
+| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-linux-x64) | 132.4 MiB | `other` |
+| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-macos-arm64) | 120.3 MiB | `native/darwin/arm64` |
+| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-macos-x64) | 123.3 MiB | `native/darwin/x64` |
+| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-windows-x64.exe) | 96.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for epiq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:35:40Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:55Z._
