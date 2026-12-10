@@ -14,15 +14,15 @@ x install epiq
 
 ## 代码洞察
 
-合计: **136,973** 行代码（覆盖前 5 种语言、共 **999** 个文件）。
+合计: **138,584** 行代码（覆盖前 5 种语言、共 **1013** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 102,154 | 9,455 | 19,940 | 782 |
-| Tsx | 26,433 | 2,213 | 2,498 | 188 |
+| TypeScript | 103,733 | 9,533 | 20,166 | 794 |
+| Tsx | 26,439 | 2,214 | 2,499 | 188 |
 | Json | 7,587 | 0 | 0 | 7 |
-| JavaScript | 566 | 92 | 94 | 15 |
-| Sh | 209 | 98 | 48 | 7 |
+| JavaScript | 574 | 96 | 97 | 16 |
+| Sh | 227 | 101 | 53 | 8 |
 
 ## 源代码
 
@@ -32,38 +32,38 @@ x install epiq
 
 ## 发布
 
-- **最新版本**: `v1.19.1` (2026-12-01)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v1.19.3` (2026-12-10)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 597 · **Fork**: 26 · **开放 issue**: 20 · **贡献者**: 9
+- **Star**: 597 · **Fork**: 26 · **开放 issue**: 20 · **贡献者**: 10
 
 ## 累计统计
 
-- **发布数**: 70 · **已合并 PR**: 596 · **开放 PR**: 2 · **已关闭 issue**: 19 · **开放 issue**: 1 · **提交数**: 1670
+- **发布数**: 72 · **已合并 PR**: 602 · **开放 PR**: 0 · **已关闭 issue**: 19 · **开放 issue**: 1 · **提交数**: 1685
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 57 | 2 | 0 | 1 | 49 |
-| last60d | 2026-10-10 | 15 | 171 | 2 | 5 | 1 | 216 |
-| 90d | 2026-09-10 | 24 | 326 | 2 | 9 | 1 | 650 |
-| last180d | 2026-06-12 | 59 | 560 | 2 | 16 | 1 | 1172 |
-| 360d | 2025-12-14 | 70 | 596 | 2 | 18 | 1 | 1586 |
-| last720d | 2024-12-19 | 70 | 596 | 2 | 19 | 1 | 1670 |
+| 30d | 2026-11-10 | 5 | 62 | 0 | 0 | 1 | 64 |
+| last60d | 2026-10-11 | 17 | 177 | 0 | 5 | 1 | 231 |
+| 90d | 2026-09-11 | 26 | 332 | 0 | 9 | 1 | 665 |
+| last180d | 2026-06-13 | 61 | 566 | 0 | 16 | 1 | 1187 |
+| 360d | 2025-12-15 | 72 | 602 | 0 | 18 | 1 | 1601 |
+| last720d | 2024-12-20 | 72 | 602 | 0 | 19 | 1 | 1685 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-linux-arm64) | 130.0 MiB | `native/linux/arm64` |
-| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-linux-x64) | 132.4 MiB | `other` |
-| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-macos-arm64) | 120.3 MiB | `native/darwin/arm64` |
-| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-macos-x64) | 123.3 MiB | `native/darwin/x64` |
-| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.1/epiq-windows-x64.exe) | 96.5 MiB | `native/win/x64` |
+| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-arm64) | 130.0 MiB | `native/linux/arm64` |
+| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-x64) | 132.4 MiB | `other` |
+| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-macos-arm64) | 120.3 MiB | `native/darwin/arm64` |
+| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-macos-x64) | 123.4 MiB | `native/darwin/x64` |
+| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-windows-x64.exe) | 96.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ epiq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:03:05Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:17:26Z._
