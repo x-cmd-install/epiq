@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 138874048,
       "digest": "sha256:78ee9dd880eed3373be211885199314001964b4f3ad6e4dc86d4b30bad2ae912",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-10T13:09:24Z",
       "updated_at": "2026-12-10T13:09:28Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-x64"
