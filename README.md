@@ -38,7 +38,7 @@ Total: **139,330** lines of code across **1018** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 595 · **Forks**: 26 · **Open issues**: 20 · **Contributors**: 10
+- **Stars**: 596 · **Forks**: 26 · **Open issues**: 20 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **139,330** lines of code across **1018** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 59 | 1 | 0 | 1 | 40 |
-| last60d | 2026-10-16 | 16 | 159 | 1 | 5 | 1 | 176 |
-| 90d | 2026-09-16 | 26 | 282 | 1 | 9 | 1 | 372 |
-| last180d | 2026-06-18 | 60 | 560 | 1 | 15 | 1 | 1178 |
-| 360d | 2025-12-20 | 72 | 603 | 1 | 18 | 1 | 1602 |
-| last720d | 2024-12-25 | 72 | 603 | 1 | 19 | 1 | 1686 |
+| 30d | 2026-11-16 | 5 | 57 | 1 | 0 | 1 | 40 |
+| last60d | 2026-10-17 | 16 | 159 | 1 | 3 | 1 | 176 |
+| 90d | 2026-09-17 | 25 | 271 | 1 | 9 | 1 | 372 |
+| last180d | 2026-06-19 | 58 | 558 | 1 | 15 | 1 | 1178 |
+| 360d | 2025-12-21 | 72 | 603 | 1 | 18 | 1 | 1602 |
+| last720d | 2024-12-26 | 72 | 603 | 1 | 19 | 1 | 1686 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for epiq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:55:51Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:03:47Z._
