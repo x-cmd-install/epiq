@@ -14,12 +14,12 @@ x install epiq
 
 ## Code insight
 
-Total: **139,330** lines of code across **1018** files in the top 5 languages.
+Total: **139,424** lines of code across **1018** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 104,399 | 9,560 | 20,275 | 799 |
-| Tsx | 26,519 | 2,217 | 2,504 | 188 |
+| TypeScript | 104,490 | 9,570 | 20,294 | 799 |
+| Tsx | 26,522 | 2,219 | 2,504 | 188 |
 | Json | 7,587 | 0 | 0 | 7 |
 | JavaScript | 574 | 96 | 97 | 16 |
 | Sh | 227 | 101 | 53 | 8 |
@@ -33,7 +33,7 @@ Total: **139,330** lines of code across **1018** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.3` (2026-12-10)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 5
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **139,330** lines of code across **1018** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 603 · **Open PRs**: 1 · **Closed issues**: 19 · **Open issues**: 1 · **Commits**: 1686
+- **Releases**: 72 · **Merged PRs**: 604 · **Open PRs**: 0 · **Closed issues**: 19 · **Open issues**: 1 · **Commits**: 1687
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 5 | 57 | 1 | 0 | 1 | 40 |
-| last60d | 2026-10-18 | 16 | 159 | 1 | 3 | 1 | 176 |
-| 90d | 2026-09-18 | 25 | 266 | 1 | 9 | 1 | 372 |
-| last180d | 2026-06-20 | 57 | 558 | 1 | 15 | 1 | 1178 |
-| 360d | 2025-12-22 | 72 | 603 | 1 | 18 | 1 | 1602 |
-| last720d | 2024-12-27 | 72 | 603 | 1 | 19 | 1 | 1686 |
+| 30d | 2026-11-18 | 5 | 49 | 0 | 0 | 1 | 41 |
+| last60d | 2026-10-19 | 16 | 147 | 0 | 2 | 1 | 177 |
+| 90d | 2026-09-19 | 25 | 241 | 0 | 9 | 1 | 373 |
+| last180d | 2026-06-21 | 57 | 559 | 0 | 15 | 1 | 1179 |
+| 360d | 2025-12-23 | 72 | 604 | 0 | 18 | 1 | 1603 |
+| last720d | 2024-12-28 | 72 | 604 | 0 | 19 | 1 | 1687 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for epiq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:08:58Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:38:31Z._
