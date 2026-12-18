@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 138874048,
       "digest": "sha256:78ee9dd880eed3373be211885199314001964b4f3ad6e4dc86d4b30bad2ae912",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-10T13:09:24Z",
       "updated_at": "2026-12-10T13:09:28Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-x64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 126102768,
       "digest": "sha256:8f1c30c09b8ff7e0373f63f42043af3f64410cb00dcd36310fd23bb8b10b45be",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-10T13:09:45Z",
       "updated_at": "2026-12-10T13:09:52Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-macos-arm64"
