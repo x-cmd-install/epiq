@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Issue tracking as code - follow workflows in your repo. Distributed, local and Git-backed
+Issue tracker for teams and agents, built on Git. Local-first, in the terminal or the browser. Replay the board to see who did what, and when.
 
 [![x-cmd/install — epiq Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/epiq.svg?lang=zh)](https://x-cmd.com/install/epiq)
 
@@ -14,13 +14,13 @@ x install epiq
 
 ## 代码洞察
 
-合计: **139,424** 行代码（覆盖前 5 种语言、共 **1018** 个文件）。
+合计: **139,760** 行代码（覆盖前 5 种语言、共 **1020** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 104,490 | 9,570 | 20,294 | 799 |
-| Tsx | 26,522 | 2,219 | 2,504 | 188 |
-| Json | 7,587 | 0 | 0 | 7 |
+| TypeScript | 104,793 | 9,582 | 20,353 | 801 |
+| Tsx | 26,550 | 2,223 | 2,507 | 188 |
+| Json | 7,592 | 0 | 0 | 7 |
 | JavaScript | 574 | 96 | 97 | 16 |
 | Sh | 227 | 101 | 53 | 8 |
 
@@ -32,8 +32,8 @@ x install epiq
 
 ## 发布
 
-- **最新版本**: `v1.19.3` (2026-12-10)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v1.19.4` (2026-12-20)
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -42,28 +42,28 @@ x install epiq
 
 ## 累计统计
 
-- **发布数**: 72 · **已合并 PR**: 604 · **开放 PR**: 1 · **已关闭 issue**: 19 · **开放 issue**: 1 · **提交数**: 1687
+- **发布数**: 73 · **已合并 PR**: 608 · **开放 PR**: 0 · **已关闭 issue**: 19 · **开放 issue**: 1 · **提交数**: 1691
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 22 | 1 | 0 | 1 | 21 |
-| last60d | 2026-10-21 | 13 | 137 | 1 | 2 | 1 | 100 |
-| 90d | 2026-09-21 | 22 | 219 | 1 | 9 | 1 | 369 |
-| last180d | 2026-06-23 | 57 | 553 | 1 | 15 | 1 | 1166 |
-| 360d | 2025-12-25 | 72 | 604 | 1 | 18 | 1 | 1603 |
-| last720d | 2024-12-30 | 72 | 604 | 1 | 19 | 1 | 1687 |
+| 30d | 2026-11-21 | 5 | 24 | 0 | 0 | 1 | 25 |
+| last60d | 2026-10-22 | 14 | 141 | 0 | 2 | 1 | 104 |
+| 90d | 2026-09-22 | 23 | 223 | 0 | 9 | 1 | 373 |
+| last180d | 2026-06-24 | 55 | 553 | 0 | 15 | 1 | 1170 |
+| 360d | 2025-12-26 | 73 | 608 | 0 | 18 | 1 | 1607 |
+| last720d | 2024-12-31 | 73 | 608 | 0 | 19 | 1 | 1691 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-arm64) | 130.0 MiB | `native/linux/arm64` |
-| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-linux-x64) | 132.4 MiB | `other` |
-| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-macos-arm64) | 120.3 MiB | `native/darwin/arm64` |
-| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-macos-x64) | 123.4 MiB | `native/darwin/x64` |
-| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.3/epiq-windows-x64.exe) | 96.5 MiB | `native/win/x64` |
+| [epiq-linux-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-linux-arm64) | 129.9 MiB | `native/linux/arm64` |
+| [epiq-linux-x64](https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-linux-x64) | 132.4 MiB | `other` |
+| [epiq-macos-arm64](https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-macos-arm64) | 120.4 MiB | `native/darwin/arm64` |
+| [epiq-macos-x64](https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-macos-x64) | 123.7 MiB | `native/darwin/x64` |
+| [epiq-windows-x64.exe](https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-windows-x64.exe) | 96.8 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ epiq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:19:36Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:56:31Z._
