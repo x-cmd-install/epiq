@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 138808512,
       "digest": "sha256:492a55817f1ce80b48a07e5cb6eb85e270cb354bb7c494448236363ff8e65b83",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-20T22:47:20Z",
       "updated_at": "2026-12-20T22:47:25Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-linux-x64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 101516800,
       "digest": "sha256:5294d706d607a8d147d345cc0ebf0dbed2b09bfd2b4975a0a694d65848f326b9",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-20T22:48:20Z",
       "updated_at": "2026-12-20T22:48:24Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-windows-x64.exe"
