@@ -48,12 +48,12 @@ Total: **139,760** lines of code across **1020** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 27 | 1 | 0 | 0 | 25 |
-| last60d | 2026-10-26 | 11 | 114 | 1 | 2 | 0 | 104 |
-| 90d | 2026-09-26 | 23 | 224 | 1 | 9 | 0 | 373 |
-| last180d | 2026-06-28 | 51 | 555 | 1 | 16 | 0 | 1170 |
-| 360d | 2025-12-30 | 73 | 613 | 1 | 19 | 0 | 1607 |
-| last720d | 2025-01-04 | 73 | 613 | 1 | 20 | 0 | 1691 |
+| 30d | 2026-11-26 | 4 | 24 | 1 | 0 | 0 | 25 |
+| last60d | 2026-10-27 | 10 | 107 | 1 | 2 | 0 | 104 |
+| 90d | 2026-09-27 | 23 | 223 | 1 | 9 | 0 | 373 |
+| last180d | 2026-06-29 | 51 | 555 | 1 | 16 | 0 | 1170 |
+| 360d | 2025-12-31 | 73 | 613 | 1 | 19 | 0 | 1607 |
+| last720d | 2025-01-05 | 73 | 613 | 1 | 20 | 0 | 1691 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for epiq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:28:45Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:15:17Z._
