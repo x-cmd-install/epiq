@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 136252544,
       "digest": "sha256:1fca6c1d6a65e5a298fd73f7c46661f328856d6c1fa3a1fc7aabb00d4f85f7a5",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-20T22:47:47Z",
       "updated_at": "2026-12-20T22:47:53Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-linux-arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 138808512,
       "digest": "sha256:492a55817f1ce80b48a07e5cb6eb85e270cb354bb7c494448236363ff8e65b83",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-20T22:47:20Z",
       "updated_at": "2026-12-20T22:47:25Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-linux-x64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 126223376,
       "digest": "sha256:06e1fea2ae546dd376680bebdce0d9efeb9d2b6ef328a9595eb8596ce732ce15",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-20T22:48:52Z",
       "updated_at": "2026-12-20T22:48:58Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-macos-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 129757600,
       "digest": "sha256:558d84d5e12eff0a7abd9b22439629517ca415e614be72217203a536e8a8cfc6",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-20T22:48:52Z",
       "updated_at": "2026-12-20T22:48:59Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-macos-x64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 101516800,
       "digest": "sha256:5294d706d607a8d147d345cc0ebf0dbed2b09bfd2b4975a0a694d65848f326b9",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-20T22:48:20Z",
       "updated_at": "2026-12-20T22:48:24Z",
       "browser_download_url": "https://github.com/ljtn/epiq/releases/download/v1.19.4/epiq-windows-x64.exe"
